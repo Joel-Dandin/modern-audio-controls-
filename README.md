@@ -2,6 +2,8 @@
 
 A Tauri 2 desktop app with a React and TypeScript interface for adjusting system volume and controlling the active media player.
 
+> **Status:** Work in progress. Features and behavior may change or be incomplete.
+
 ![Modern Audio Controls interface](docs/screenshot.png)
 
 The screenshot shows the frontend in a regular browser. System volume, playback metadata, and transport controls require the native Tauri process and a supported Linux desktop session.
